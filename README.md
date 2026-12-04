@@ -2,7 +2,7 @@
 
 Fullstack developer, Product Owner and Scrum Master, based in Montréal. Final-year Computer Science Technology student (DEC, Cégep Saint-Jean-sur-Richelieu, graduating 2027).
 
-> **No LinkedIn yet.** Everything a recruiter would look for is right here.
+> Everything a recruiter would look for is right here, also on [LinkedIn](https://www.linkedin.com/in/princekiese).
 
 ```json
 {
@@ -56,10 +56,12 @@ Fullstack developer, Product Owner and Scrum Master, based in Montréal. Final-y
   },
   "languages": ["French", "English", "Lingala"],
   "lookingFor": "Paid software internship in Greater Montréal: final-year stage March to May 2027, open to starting earlier part-time",
-  "contact": "kieseprince@gmail.com"
+  "contact": "kieseprince@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/princekiese"
 }
 ```
 
 ### Where to look
 - 🌐 [meltdownapp.com](https://meltdownapp.com): the production platform I helped build and lead
+- 💼 [LinkedIn](https://www.linkedin.com/in/princekiese)
 - 📫 kieseprince@gmail.com
