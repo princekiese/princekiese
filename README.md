@@ -8,7 +8,7 @@ Fullstack developer, Product Owner and Scrum Master, based in Montréal. Final-y
 {
   "name": "Prince Elonga Kiese",
   "location": "Montréal, QC, Canada",
-  "role": ["Fullstack Developer", "Product Owner", "Scrum Master"],
+  "role": ["Fullstack Developer", "PO],
   "education": {
     "program": "Computer Science Technology (DEC, Techniques de l'informatique)",
     "school": "Cégep Saint-Jean-sur-Richelieu",
